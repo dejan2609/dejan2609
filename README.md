@@ -26,7 +26,7 @@
     - **[Upgrade argparse4 from 0.7.0 to 0.9.0](https://github.com/apache/kafka/pull/23796)**
     - **[Upgrade Gradle to 9.8.2 (security fix) and fetch the wrapper jar from a pinned commit](https://github.com/apache/kafka/pull/23770)**
 
-### ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+### Maven-related contributions: ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 | project name            | commits and PRs                                                                                                         |
 |:------------------------|:-------------------------------------------------------------------------------------------------------------------------|
 | Apache Maven            | https://github.com/apache/maven/commits?author=dejan2609                                                                 |
@@ -65,10 +65,15 @@ My role: I created a few tickets and testing PRs in order to enable Kafka's Java
   - **[[Corner case] build.gradle RAT task license configuration is reported as a license finding](https://github.com/eskatos/creadur-rat-gradle/issues/40)**
 - **Apache Software Foundation**:
   - <details>
-        <summary><b>💡 <mark>Click here</mark> to expand (or collapse) the list of 40+ issues I created in the ASF JIRA</b></summary>
+        <summary><b>💡 <mark>Click here</mark> to expand (or collapse) the list of 50+ issues I created in the ASF JIRA</b></summary>
 
     - **[BCEL-377    Fix testing on Java 24 and up](https://issues.apache.org/jira/browse/BCEL-377)** (with follow-up: **[SpotBugs release: Apache bcel version 6.11.0 and Java 25 build](https://github.com/spotbugs/spotbugs/pull/3763)**)
     - **[MNG-6282    Console output has no colors in shell (both Git Bash and Cygwin) [regression in Jansi 1.16 / Maven 3.5.1]](https://issues.apache.org/jira/browse/MNG-6282)**
+    - **[FLINK-41784 Bump required Maven version from 3.9 to 3.10](https://issues.apache.org/jira/browse/FLINK-41784)**
+    - **[KAFKA-21299 Upgrade Gradle to 9.8.2 (security fix)]( https://issues.apache.org/jira/browse/KAFKA-21299)**
+    - **[KAFKA-21326 Enable Gradle configuration cache](https://issues.apache.org/jira/browse/KAFKA-21326)**
+    - **[KAFKA-21797 Gradle-versions-plugin update 0.64.0 --> 0.67.0 (Gradle 10 deprecations are cleared)](https://issues.apache.org/jira/browse/KAFKA-21797)**
+    - **[KAFKA-21815 Upgrade SpotBugs version from 4.9 to 4.10](https://issues.apache.org/jira/browse/KAFKA-21815)**
     - **[KAFKA-21126 Version updates for build and project dependencies;`gradle-versions-plugin` reference has been moved to `settings.gradle`](https://issues.apache.org/jira/browse/KAFKA-21126)**
     - **[KAFKA-21086 Drop GrGit dependency usage (in favor of existing Eclipse JGit)](https://issues.apache.org/jira/browse/KAFKA-21086)**
     - **[KAFKA-21064 Apache RAT Gradle plugin version upgrade: 0.8.1 --> 0.11.0](https://issues.apache.org/jira/browse/KAFKA-21064)**
